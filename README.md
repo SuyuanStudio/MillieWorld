@@ -38,3 +38,7 @@ Commercial use, modification, reposting, or use for AI training/dataset collecti
 Friendly fanart / gift art for these original characters is welcome, for non-commercial personal appreciation only.
 If you create fanart, please credit the original character designer.
 You may NOT edit, redistribute, or sell the character artwork without explicit written permission.
+
+<p align="center">
+  <img src="assets/mlw-main.png" alt="MillieWorld" width="1000">
+</p>
