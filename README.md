@@ -30,3 +30,11 @@ This repository is publicly accessible worldwide. We maintain a positive, fact-r
 The worldbuilding and character text content of this repository are under MIT License.
 All illustrations and OC character visuals are NOT covered by the MIT license, all rights reserved.
 Commercial use, modification, reposting, or use for AI training/dataset collection without permission is prohibited.
+
+#关于二创 About Fanart & Gift Art
+欢迎为本项目原创角色绘制非商用的同人、赠图，仅限个人欣赏。
+绘制同人请标注原角色作者。
+未经书面许可，不允许修改、二次分发、售卖角色原画。
+Friendly fanart / gift art for these original characters is welcome, for non-commercial personal appreciation only.
+If you create fanart, please credit the original character designer.
+You may NOT edit, redistribute, or sell the character artwork without explicit written permission.
